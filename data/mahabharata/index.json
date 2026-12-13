@@ -1,0 +1,26 @@
+{
+  "epic": "mahabharata",
+  "name": "మహాభారతం",
+  "nameEn": "Mahabharata",
+  "introduction": "మహాభారతం వ్యాస మహర్షి రచించిన ప్రపంచంలోని అతి పెద్ద కావ్యాలలో ఒకటి. ఇది కౌరవ-పాండవుల యుద్ధం, ధర్మ సంక్షోభం, భగవద్గీతను కలిగి ఉంది. 18 పర్వాలుగా విభజించబడింది.",
+  "parvas": [
+    {"id": "adi-parva", "name": "ఆది పర్వం", "nameEn": "Adi Parva", "summary": "కురు వంశం, భీష్ముడు, పాండవ-కౌరవ జననం, ద్రౌపదీ స్వయంవరం."},
+    {"id": "sabha-parva", "name": "సభా పర్వం", "nameEn": "Sabha Parva", "summary": "మయసభ, రాజసూయ, ద్యూతం, ద్రౌపదీ వస్త్రాపహరణం."},
+    {"id": "vana-parva", "name": "వన పర్వం", "nameEn": "Vana Parva", "summary": "పాండవుల అరణ్యవాసం, అనేక ఉపకథలు, అర్జున తపస్సు."},
+    {"id": "virata-parva", "name": "విరాట పర్వం", "nameEn": "Virata Parva", "summary": "అజ్ఞాతవాసం, విరాట రాజు కొలువు, గోగ్రహణ యుద్ధం."},
+    {"id": "udyoga-parva", "name": "ఉద్యోగ పర్వం", "nameEn": "Udyoga Parva", "summary": "యుద్ధ సన్నాహాలు, కృష్ణ దౌత్యం, సైన్య సమీకరణ."},
+    {"id": "bhishma-parva", "name": "భీష్మ పర్వం", "nameEn": "Bhishma Parva", "summary": "యుద్ధం మొదటి పది రోజులు, భగవద్గీత, భీష్మ పతనం."},
+    {"id": "drona-parva", "name": "ద్రోణ పర్వం", "nameEn": "Drona Parva", "summary": "ద్రోణ సేనాపత్యం, అభిమన్యు వధ, ద్రోణ వధ."},
+    {"id": "karna-parva", "name": "కర్ణ పర్వం", "nameEn": "Karna Parva", "summary": "కర్ణ సేనాపత్యం, కర్ణ-అర్జున యుద్ధం, కర్ణ వధ."},
+    {"id": "shalya-parva", "name": "శల్య పర్వం", "nameEn": "Shalya Parva", "summary": "శల్య సేనాపత్యం, గదా యుద్ధం, దుర్యోధన పతనం."},
+    {"id": "sauptika-parva", "name": "సౌప్తిక పర్వం", "nameEn": "Sauptika Parva", "summary": "అశ్వత్థామ రాత్రి దాడి, ఉపపాండవుల వధ."},
+    {"id": "stri-parva", "name": "స్త్రీ పర్వం", "nameEn": "Stri Parva", "summary": "స్త్రీల విలాపం, గాంధారి శాపం."},
+    {"id": "shanti-parva", "name": "శాంతి పర్వం", "nameEn": "Shanti Parva", "summary": "యుధిష్ఠిర పట్టాభిషేకం, భీష్మ ఉపదేశం."},
+    {"id": "anushasana-parva", "name": "అనుశాసన పర్వం", "nameEn": "Anushasana Parva", "summary": "భీష్ముని ధర్మోపదేశాలు, దాన మహిమ."},
+    {"id": "ashvamedhika-parva", "name": "అశ్వమేధిక పర్వం", "nameEn": "Ashvamedhika Parva", "summary": "అశ్వమేధ యాగం, అర్జున దిగ్విజయం."},
+    {"id": "ashramavasika-parva", "name": "ఆశ్రమవాసిక పర్వం", "nameEn": "Ashramavasika Parva", "summary": "ధృతరాష్ట్రాది ఆశ్రమ ప్రవేశం."},
+    {"id": "mausala-parva", "name": "మౌసల పర్వం", "nameEn": "Mausala Parva", "summary": "యాదవుల నాశనం, కృష్ణ నిర్యాణం."},
+    {"id": "mahaprasthanika-parva", "name": "మహాప్రస్థానిక పర్వం", "nameEn": "Mahaprasthanika Parva", "summary": "పాండవుల మహాప్రస్థానం."},
+    {"id": "svargarohana-parva", "name": "స్వర్గారోహణ పర్వం", "nameEn": "Svargarohana Parva", "summary": "యుధిష్ఠిర స్వర్గ ప్రవేశం."}
+  ]
+}
