@@ -1,79 +1,96 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="te">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Divya Kathalu — Ramayana · Mahabharata · Bhagavad Gita</title>
-<meta name="description" content="Read the Ramayana, Mahabharata and Bhagavad Gita with Sanskrit, transliteration, Telugu and English side by side.">
-<meta name="theme-color" content="#b45309">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Telugu:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Divya Kathalu – దివ్య కథలు. రామాయణం, మహాభారతం, భగవద్గీత – Hindu epics in Telugu." />
+  <title>Divya Kathalu – దివ్య కథలు</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" id="logoLink">
+        Divya Kathalu
+        <span>దివ్య కథలు</span>
+      </a>
 
-<a class="skip-link" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="#/">
-      <!-- SVG లోగో -->
-      <svg class="brand-mark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-          <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#eab308" />
-            <stop offset="100%" stop-color="#b45309" />
-          </linearGradient>
-        </defs>
-        <circle cx="50" cy="50" r="48" fill="url(#goldGrad)" />
-        <text x="50" y="68" font-size="55" text-anchor="middle" fill="#fff" font-family="serif">ॐ</text>
-      </svg>
-      
-      <span class="brand-text">
-        <strong>Divya Kathalu</strong>
-        <small lang="te">దివ్య కథలు</small>
-      </span>
-    </a>
-
-    <nav class="main-nav" aria-label="Primary">
-      <ul id="book-nav"></ul>
-    </nav>
-
-    <div class="header-tools">
-      <div class="search-box" role="search">
-        <label class="visually-hidden" for="search-input">Search the library</label>
-        <input id="search-input" type="search" placeholder="Search verses, chapters…" autocomplete="off" spellcheck="false">
-        <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>×</button>
-        <div id="search-panel" class="search-panel" hidden></div>
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="globalSearch"
+          placeholder="వెతకండి – Search stories, characters, chapters…"
+          autocomplete="off"
+          aria-label="Global search"
+        />
+        <div class="search-results" id="searchResults" role="listbox"></div>
       </div>
 
-      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
-        <span class="theme-icon">🌙</span>
-      </button>
+      <button type="button" class="theme-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle dark mode">🌙</button>
     </div>
-  </div>
-</header>
+  </header>
 
-<main id="main" class="container" tabindex="-1"></main>
+  <main>
+    <!-- HOME -->
+    <section id="homeView" class="view active">
+      <div class="hero">
+        <h1>Divya Kathalu</h1>
+        <p class="subtitle">దివ్య కథలు</p>
+        <p>
+          హిందూ ఇతిహాసాలైన రామాయణం, మహాభారతం మరియు భగవద్గీతను సరళమైన తెలుగులో చదవండి.
+          ధర్మం, భక్తి, కర్తవ్యం – ఈ దివ్య కథలు జీవితానికి మార్గదర్శకాలు.
+        </p>
+      </div>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <p><strong>Divya Kathalu</strong> — a quiet reading room for the epics of India.</p>
-    <p class="muted">Sanskrit · Transliteration · తెలుగు · English</p>
-  </div>
-</footer>
+      <div class="epics-grid">
+        <article class="epic-card" data-epic="ramayana" tabindex="0">
+          <div class="icon">🏹</div>
+          <h2>Ramayana</h2>
+          <div class="telugu">రామాయణం</div>
+          <p>వాల్మీకి ఆదికావ్యం. శ్రీరాముని జీవితం, సీతా సహనం, హనుమంతుని భక్తి – ఏడు కాండలు.</p>
+        </article>
 
-<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+        <article class="epic-card" data-epic="mahabharata" tabindex="0">
+          <div class="icon">⚔️</div>
+          <h2>Mahabharata</h2>
+          <div class="telugu">మహాభారతం</div>
+          <p>వ్యాస మహాకావ్యం. కురుక్షేత్ర యుద్ధం, ధర్మ సంక్షోభం, 18 పర్వాల గొప్ప కథ.</p>
+        </article>
 
-<!-- బ్యాక్ బటన్ -->
-<button id="fab-back" class="fab-back" onclick="history.back()" title="Go Back" aria-label="Go Back">
-  ←
-</button>
+        <article class="epic-card" data-epic="bhagavad-gita" tabindex="0">
+          <div class="icon">🕉️</div>
+          <h2>Bhagavad Gita</h2>
+          <div class="telugu">భగవద్గీత</div>
+          <p>కృష్ణార్జున సంవాదం. కర్మ, భక్తి, జ్ఞాన యోగాలు – 18 అధ్యాయాల శాశ్వత బోధ.</p>
+        </article>
+      </div>
+    </section>
 
-<script src="js/content.js"></script>
-<script src="js/search.js"></script>
-<script src="js/app.js"></script>
+    <!-- EPIC LIST VIEW -->
+    <section id="epicView" class="view">
+      <div id="epicContent"></div>
+    </section>
+
+    <!-- STORY / CHAPTER READER -->
+    <section id="readerView" class="view">
+      <div id="readerContent"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Divya Kathalu – దివ్య కథలు</strong></p>
+    <p>రామాయణం · మహాభారతం · భగవద్గీత</p>
+    <p style="margin-top:0.6rem;font-size:0.85rem">
+      Pure HTML, CSS &amp; JavaScript · Content in JSON · No images · Built for reading
+    </p>
+  </footer>
+
+  <script src="js/content.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
