@@ -1,0 +1,26 @@
+{
+  "epic": "bhagavad-gita",
+  "name": "భగవద్గీత",
+  "nameEn": "Bhagavad Gita",
+  "introduction": "భగవద్గీత మహాభారతంలోని భీష్మ పర్వంలో భాగం. కురుక్షేత్ర యుద్ధ రంగంలో అర్జునుని విషాదాన్ని తొలగించడానికి శ్రీకృష్ణుడు చేసిన ఉపదేశం. 18 అధ్యాయాలు, సుమారు 700 శ్లోకాలు. కర్మయోగం, భక్తియోగం, జ్ఞానయోగం – జీవిత మార్గదర్శకం.",
+  "chapters": [
+    {"id": "chapter-01", "number": 1, "name": "అర్జున విషాద యోగం", "nameEn": "Arjuna Vishada Yoga", "versesCount": 47, "summary": "అర్జునుని విషాదం మరియు యుద్ధం చేయనని నిరాకరణ."},
+    {"id": "chapter-02", "number": 2, "name": "సాంఖ్య యోగం", "nameEn": "Sankhya Yoga", "versesCount": 72, "summary": "ఆత్మ అమరత్వం, స్థితప్రజ్ఞుడు, కర్మయోగ ప్రారంభం."},
+    {"id": "chapter-03", "number": 3, "name": "కర్మ యోగం", "nameEn": "Karma Yoga", "versesCount": 43, "summary": "నిష్కామ కర్మ యొక్క ప్రాముఖ్యత."},
+    {"id": "chapter-04", "number": 4, "name": "జ్ఞాన కర్మ సన్యాస యోగం", "nameEn": "Jnana Karma Sanyasa Yoga", "versesCount": 42, "summary": "జ్ఞానం, అవతార రహస్యం, యజ్ఞాలు."},
+    {"id": "chapter-05", "number": 5, "name": "కర్మ సన్యాస యోగం", "nameEn": "Karma Sanyasa Yoga", "versesCount": 29, "summary": "సన్యాసం మరియు కర్మయోగం సమానం."},
+    {"id": "chapter-06", "number": 6, "name": "ధ్యాన యోగం", "nameEn": "Dhyana Yoga", "versesCount": 47, "summary": "ధ్యానం, మనసు నిగ్రహం."},
+    {"id": "chapter-07", "number": 7, "name": "జ్ఞాన విజ్ఞాన యోగం", "nameEn": "Jnana Vijnana Yoga", "versesCount": 30, "summary": "భగవంతుని ప్రకృతి, భక్తుల రకాలు."},
+    {"id": "chapter-08", "number": 8, "name": "అక్షర బ్రహ్మ యోగం", "nameEn": "Akshara Brahma Yoga", "versesCount": 28, "summary": "బ్రహ్మ, అధ్యాత్మ, అంతిమ కాలం."},
+    {"id": "chapter-09", "number": 9, "name": "రాజవిద్యా రాజగుహ్య యోగం", "nameEn": "Raja Vidya Raja Guhya Yoga", "versesCount": 34, "summary": "రాజవిద్య, భక్తి మహిమ."},
+    {"id": "chapter-10", "number": 10, "name": "విభూతి యోగం", "nameEn": "Vibhuti Yoga", "versesCount": 42, "summary": "భగవంతుని విభూతులు."},
+    {"id": "chapter-11", "number": 11, "name": "విశ్వరూప దర్శన యోగం", "nameEn": "Vishvarupa Darshana Yoga", "versesCount": 55, "summary": "విశ్వరూప సందర్శనం."},
+    {"id": "chapter-12", "number": 12, "name": "భక్తి యోగం", "nameEn": "Bhakti Yoga", "versesCount": 20, "summary": "భక్తి మార్గం, భక్త లక్షణాలు."},
+    {"id": "chapter-13", "number": 13, "name": "క్షేత్ర క్షేత్రజ్ఞ విభాగ యోగం", "nameEn": "Kshetra Kshetrajna Vibhaga Yoga", "versesCount": 35, "summary": "శరీరం మరియు ఆత్మ."},
+    {"id": "chapter-14", "number": 14, "name": "గుణత్రయ విభాగ యోగం", "nameEn": "Gunatraya Vibhaga Yoga", "versesCount": 27, "summary": "సత్త్వ, రజస్సు, తమస్సు."},
+    {"id": "chapter-15", "number": 15, "name": "పురుషోత్తమ యోగం", "nameEn": "Purushottama Yoga", "versesCount": 20, "summary": "అశ్వత్థ వృక్షం, పురుషోత్తముడు."},
+    {"id": "chapter-16", "number": 16, "name": "దైవాసుర సంపద్విభాగ యోగం", "nameEn": "Daivasura Sampad Vibhaga Yoga", "versesCount": 24, "summary": "దైవీ మరియు ఆసురీ సంపద్దులు."},
+    {"id": "chapter-17", "number": 17, "name": "శ్రద్ధాత్రయ విభాగ యోగం", "nameEn": "Shraddhatraya Vibhaga Yoga", "versesCount": 28, "summary": "శ్రద్ధా త్రయం, ఆహారం, యజ్ఞం."},
+    {"id": "chapter-18", "number": 18, "name": "మోక్ష సన్యాస యోగం", "nameEn": "Moksha Sanyasa Yoga", "versesCount": 78, "summary": "సన్యాసం, త్యాగం, స్వధర్మం, శరణాగతి."}
+  ]
+}
