@@ -1,0 +1,13 @@
+{
+  "id": "chapter-06",
+  "number": 6,
+  "name": "ధ్యాన యోగం",
+  "nameEn": "Dhyana Yoga",
+  "introduction": "ధ్యాన విధానం, మనసు నిగ్రహం, యోగభ్రష్టుని గతి వివరించబడతాయి.",
+  "teachings": [
+    "ఈ అధ్యాయం యొక్క ముఖ్య బోధలు సంబంధిత యోగ మార్గానికి సంబంధించినవి.",
+    "పూర్తి వివరాల కోసం ప్రామాణిక భాష్యాలను చూడండి."
+  ],
+  "note": "పూర్తి 47 శ్లోకాలు ఇంకా జోడించబడలేదు. ఈ JSON ఫైలులో verses arrayని విస్తరించి authentic Sanskrit, Telugu pronunciation, meaning, explanation జోడించవచ్చు. Do not treat sample or missing verses as complete.",
+  "verses": []
+}

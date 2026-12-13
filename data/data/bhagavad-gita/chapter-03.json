@@ -1,0 +1,13 @@
+{
+  "id": "chapter-03",
+  "number": 3,
+  "name": "కర్మ యోగం",
+  "nameEn": "Karma Yoga",
+  "introduction": "నిష్కామ కర్మ యొక్క ఆవశ్యకత, లోకసంగ్రహం, కామ-క్రోధ నిగ్రహం బోధించబడతాయి.",
+  "teachings": [
+    "ఈ అధ్యాయం యొక్క ముఖ్య బోధలు సంబంధిత యోగ మార్గానికి సంబంధించినవి.",
+    "పూర్తి వివరాల కోసం ప్రామాణిక భాష్యాలను చూడండి."
+  ],
+  "note": "పూర్తి 43 శ్లోకాలు ఇంకా జోడించబడలేదు. ఈ JSON ఫైలులో verses arrayని విస్తరించి authentic Sanskrit, Telugu pronunciation, meaning, explanation జోడించవచ్చు. Do not treat sample or missing verses as complete.",
+  "verses": []
+}

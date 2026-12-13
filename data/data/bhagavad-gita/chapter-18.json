@@ -1,0 +1,13 @@
+{
+  "id": "chapter-18",
+  "number": 18,
+  "name": "మోక్ష సన్యాస యోగం",
+  "nameEn": "Moksha Sanyasa Yoga",
+  "introduction": "సన్యాసం-త్యాగం భేదం, గుణాల ప్రకారం కర్మ, స్వధర్మం, శరణాగతి. గీత ఉపసంహారం.",
+  "teachings": [
+    "ఈ అధ్యాయం యొక్క ముఖ్య బోధలు సంబంధిత యోగ మార్గానికి సంబంధించినవి.",
+    "పూర్తి వివరాల కోసం ప్రామాణిక భాష్యాలను చూడండి."
+  ],
+  "note": "పూర్తి 78 శ్లోకాలు ఇంకా జోడించబడలేదు. ఈ JSON ఫైలులో verses arrayని విస్తరించి authentic Sanskrit, Telugu pronunciation, meaning, explanation జోడించవచ్చు. Do not treat sample or missing verses as complete.",
+  "verses": []
+}

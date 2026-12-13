@@ -1,0 +1,13 @@
+{
+  "id": "chapter-05",
+  "number": 5,
+  "name": "కర్మ సన్యాస యోగం",
+  "nameEn": "Karma Sanyasa Yoga",
+  "introduction": "సన్యాసం మరియు కర్మయోగం రెండూ ఒకే ఫలితానికి దారితీస్తాయని చెప్పబడింది.",
+  "teachings": [
+    "ఈ అధ్యాయం యొక్క ముఖ్య బోధలు సంబంధిత యోగ మార్గానికి సంబంధించినవి.",
+    "పూర్తి వివరాల కోసం ప్రామాణిక భాష్యాలను చూడండి."
+  ],
+  "note": "పూర్తి 29 శ్లోకాలు ఇంకా జోడించబడలేదు. ఈ JSON ఫైలులో verses arrayని విస్తరించి authentic Sanskrit, Telugu pronunciation, meaning, explanation జోడించవచ్చు. Do not treat sample or missing verses as complete.",
+  "verses": []
+}

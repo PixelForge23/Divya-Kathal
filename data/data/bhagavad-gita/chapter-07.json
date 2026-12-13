@@ -1,0 +1,13 @@
+{
+  "id": "chapter-07",
+  "number": 7,
+  "name": "జ్ఞాన విజ్ఞాన యోగం",
+  "nameEn": "Jnana Vijnana Yoga",
+  "introduction": "భగవంతుని అపర-పర ప్రకృతి, మాయ, నాలుగు రకాల భక్తులు.",
+  "teachings": [
+    "ఈ అధ్యాయం యొక్క ముఖ్య బోధలు సంబంధిత యోగ మార్గానికి సంబంధించినవి.",
+    "పూర్తి వివరాల కోసం ప్రామాణిక భాష్యాలను చూడండి."
+  ],
+  "note": "పూర్తి 30 శ్లోకాలు ఇంకా జోడించబడలేదు. ఈ JSON ఫైలులో verses arrayని విస్తరించి authentic Sanskrit, Telugu pronunciation, meaning, explanation జోడించవచ్చు. Do not treat sample or missing verses as complete.",
+  "verses": []
+}

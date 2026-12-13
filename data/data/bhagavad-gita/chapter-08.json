@@ -1,0 +1,13 @@
+{
+  "id": "chapter-08",
+  "number": 8,
+  "name": "అక్షర బ్రహ్మ యోగం",
+  "nameEn": "Akshara Brahma Yoga",
+  "introduction": "బ్రహ్మ, అధ్యాత్మ, కర్మ, అంతిమ సమయంలో స్మరణ.",
+  "teachings": [
+    "ఈ అధ్యాయం యొక్క ముఖ్య బోధలు సంబంధిత యోగ మార్గానికి సంబంధించినవి.",
+    "పూర్తి వివరాల కోసం ప్రామాణిక భాష్యాలను చూడండి."
+  ],
+  "note": "పూర్తి 28 శ్లోకాలు ఇంకా జోడించబడలేదు. ఈ JSON ఫైలులో verses arrayని విస్తరించి authentic Sanskrit, Telugu pronunciation, meaning, explanation జోడించవచ్చు. Do not treat sample or missing verses as complete.",
+  "verses": []
+}
