@@ -1,71 +1,86 @@
-
-/* ==========================================
-   DIVYA KATHALU 2.0 - PREMIUM UPGRADE
-   Responsive + Animation + Smooth UI
-========================================== */
-
-/* Smooth scrolling and layout */
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 100px;
-  -webkit-text-size-adjust: 100%;
+/* =========================================
+   HERO DEITY CAROUSEL & ANIMATIONS
+   ========================================= */
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  height: clamp(320px, 52vh, 480px);
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 12px 36px rgba(139, 58, 18, 0.18);
+  border: 1.5px solid var(--border);
+  background: #2c1810;
 }
 
-body {
-  overflow-x: hidden;
-  -webkit-tap-highlight-color: transparent;
-  text-rendering: optimizeLegibility;
+.carousel-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
 }
 
-/* Better font rendering */
-button,
-input,
-textarea,
-select {
-  font: inherit;
-  max-width: 100%;
+.carousel-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.9s ease, visibility 0.9s ease;
+  background: var(--fallback-bg, linear-gradient(135deg, #2c1810, #8b3a12));
 }
 
-button,
-a,
-.epic-card,
-.item-card {
-  touch-action: manipulation;
+.carousel-slide.active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
 }
 
-/* Premium selection */
-::selection {
-  background: var(--saffron);
-  color: #fff;
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transform: scale(1);
+  transition: transform 6s ease-out;
 }
 
-/* Header animation */
-.site-header {
-  transition: background 0.3s ease,
-              box-shadow 0.3s ease;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+/* Slow Ken Burns zoom on active slide */
+.carousel-slide.active img {
+  transform: scale(1.08);
 }
 
-/* Logo hover */
-.logo {
-  transition: transform 0.3s ease,
-              color 0.3s ease;
+.slide-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(26, 14, 8, 0.92) 0%,
+    rgba(26, 14, 8, 0.48) 52%,
+    rgba(26, 14, 8, 0.2) 100%
+  );
 }
 
-.logo:hover {
-  transform: translateY(-2px);
+.slide-content {
+  position: absolute;
+  bottom: 2.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92%, 760px);
+  text-align: center;
+  color: #fdf8f0;
+  z-index: 3;
 }
 
-/* Hero entrance animation */
-.hero {
-  animation: heroReveal 0.8s ease both;
+.carousel-slide.active .slide-content > * {
+  animation: slideTextUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+.carousel-slide.active .slide-content h1 { animation-delay: 0.1s; }
+.carousel-slide.active .slide-content .deity-title { animation-delay: 0.2s; }
+.carousel-slide.active .slide-content .deity-desc { animation-delay: 0.3s; }
 
-@keyframes heroReveal {
+@keyframes slideTextUp {
   from {
     opacity: 0;
-    transform: translateY(25px);
+    transform: translateY(18px);
   }
   to {
     opacity: 1;
@@ -73,325 +88,176 @@ a,
   }
 }
 
-/* Epic cards */
+.deity-badge {
+  display: inline-block;
+  padding: 0.28rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(230, 126, 34, 0.25);
+  border: 1px solid rgba(243, 156, 18, 0.7);
+  color: #ffd599;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.65rem;
+  backdrop-filter: blur(6px);
+}
+
+.slide-content h1 {
+  font-size: clamp(1.5rem, 4vw, 2.45rem);
+  color: #ffffff;
+  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.55);
+  margin-bottom: 0.3rem;
+  line-height: 1.25;
+}
+
+.deity-title {
+  font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+  color: #f7b731;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.deity-desc {
+  font-size: clamp(0.88rem, 2vw, 1rem);
+  color: #f3e5d8;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.55;
+}
+
+/* Prev / Next Buttons */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(26, 14, 8, 0.45);
+  color: #fff;
+  font-size: 1.15rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  transition: background 0.25s, transform 0.25s;
+}
+
+.carousel-btn:hover {
+  background: var(--saffron);
+  border-color: var(--saffron);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.carousel-btn.prev { left: 14px; }
+.carousel-btn.next { right: 14px; }
+
+/* Dots */
+.carousel-dots {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  gap: 8px;
+}
+
+.carousel-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.carousel-dot.active {
+  width: 26px;
+  background: var(--saffron);
+}
+
+/* Progress Bar */
+.carousel-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3.5px;
+  background: rgba(255, 255, 255, 0.15);
+  z-index: 6;
+}
+
+#carouselProgressBar {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--saffron), #f7b731);
+}
+
+/* Intro & Card Entrance Animations */
+.hero-intro {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  color: var(--text-muted);
+  font-size: 1.03rem;
+}
+
+.animate-fade-up {
+  animation: slideTextUp 0.7s ease both;
+}
+
+.animate-card {
+  animation: slideTextUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Enhanced Epic Card Hover */
 .epic-card {
   position: relative;
   overflow: hidden;
-  isolation: isolate;
 }
 
-.epic-card::before {
+.epic-card::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    135deg,
-    rgba(230,126,34,0.12),
-    transparent 65%
-  );
+  background: radial-gradient(circle at top right, rgba(230, 126, 34, 0.12), transparent 60%);
   opacity: 0;
-  transition: opacity 0.35s ease;
-  z-index: -1;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
 }
 
-.epic-card:hover::before {
+.epic-card:hover::after {
   opacity: 1;
 }
 
 .epic-card .icon {
-  transition: transform 0.4s ease;
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .epic-card:hover .icon {
-  transform: scale(1.15) rotate(-5deg);
+  transform: translateY(-5px) scale(1.14);
 }
 
-/* Staggered card animation */
-.epics-grid .epic-card {
-  animation: cardReveal 0.6s ease both;
-}
-
-.epics-grid .epic-card:nth-child(2) {
-  animation-delay: 0.12s;
-}
-
-.epics-grid .epic-card:nth-child(3) {
-  animation-delay: 0.24s;
-}
-
-@keyframes cardReveal {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
+/* Mobile tweaks */
+@media (max-width: 640px) {
+  .hero-carousel {
+    height: 340px;
+    border-radius: 14px;
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Item card interactions */
-.item-card {
-  transition: transform 0.25s ease,
-              border-color 0.25s ease,
-              box-shadow 0.25s ease;
-}
-
-.item-card:hover {
-  transform: translateX(4px);
-  box-shadow: var(--shadow);
-}
-
-.item-card:active,
-.epic-card:active {
-  transform: scale(0.985);
-}
-
-/* Reader animations */
-.reader {
-  animation: readerReveal 0.45s ease both;
-}
-
-@keyframes readerReveal {
-  from {
-    opacity: 0;
-    transform: translateY(15px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.story-content p {
-  text-align: justify;
-  overflow-wrap: anywhere;
-}
-
-.story-content h3 {
-  scroll-margin-top: 100px;
-}
-
-/* Verse design */
-.verse-block {
-  transition: transform 0.25s ease,
-              box-shadow 0.25s ease;
-}
-
-.verse-block:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow);
-}
-
-/* Search improvements */
-#globalSearch {
-  min-height: 46px;
-  transition: box-shadow 0.25s ease,
-              border-color 0.25s ease;
-}
-
-#globalSearch:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 4px rgba(196,92,38,0.12);
-}
-
-.search-results {
-  animation: searchReveal 0.2s ease;
-}
-
-@keyframes searchReveal {
-  from {
-    opacity: 0;
-    transform: translateY(-6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Buttons */
-button {
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-.epic-card:focus-visible,
-.item-card:focus-visible {
-  outline: 3px solid var(--saffron);
-  outline-offset: 3px;
-}
-
-/* Better footer */
-.site-footer {
-  margin-top: 2rem;
-}
-
-/* Loading animation */
-.loading::after {
-  content: "";
-  display: block;
-  width: 30px;
-  height: 30px;
-  border: 3px solid var(--border);
-  border-top-color: var(--accent);
-  border-radius: 50%;
-  margin: 15px auto 0;
-  animation: spinLoader 0.8s linear infinite;
-}
-
-@keyframes spinLoader {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-/* Error visibility */
-.error-msg {
-  overflow-wrap: anywhere;
-}
-
-/* ==========================================
-   MOBILE RESPONSIVE
-========================================== */
-
-@media (max-width: 768px) {
-
-  main {
-    padding: 1.2rem 1rem 3rem;
-  }
-
-  .site-header {
-    padding: 0.85rem 1rem;
-  }
-
-  .header-inner {
-    gap: 0.75rem;
-  }
-
-  .logo {
-    font-size: 1.3rem;
-  }
-
-  .epics-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-
-  .epic-card {
-    padding: 1.4rem 1rem;
-  }
-
-  .hero h1 {
-    font-size: clamp(1.7rem, 7vw, 2.3rem);
-  }
-
-  .hero p {
+  .carousel-btn {
+    width: 34px;
+    height: 34px;
     font-size: 0.95rem;
   }
-
-  .item-card {
-    padding: 1rem;
-  }
-
-  .story-content {
-    font-size: 1rem;
-    line-height: 1.9;
-  }
-
-  .verse-block {
-    padding: 1rem;
-  }
-
-  .story-nav {
-    gap: 0.75rem;
-  }
-
-  .story-nav button {
-    max-width: 100%;
-    width: 100%;
-    min-height: 46px;
-  }
-}
-
-/* Small mobile phones */
-@media (max-width: 380px) {
-
-  html {
-    font-size: 15px;
-  }
-
-  main {
-    padding-left: 0.8rem;
-    padding-right: 0.8rem;
-  }
-
-  .hero {
-    padding: 1.2rem 0.3rem;
-  }
-
-  .reader-header h1 {
-    font-size: 1.3rem;
-  }
-
-  .section-title {
-    font-size: 1.4rem;
-  }
-
-  .item-card h3 {
-    font-size: 1rem;
-  }
-}
-
-/* Large screens */
-@media (min-width: 1200px) {
-
-  main {
-    max-width: 1180px;
-  }
-
-  .epics-grid {
-    gap: 2rem;
-  }
-}
-
-/* Reduce motion for accessibility */
-@media (prefers-reduced-motion: reduce) {
-
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-
-/* Print-friendly reading */
-@media print {
-
-  .site-header,
-  .site-footer,
-  .search-wrap,
-  .theme-btn,
-  .story-nav {
-    display: none !important;
-  }
-
-  body {
-    background: white !important;
-    color: black !important;
-  }
-
-  .story-content {
-    font-size: 12pt;
-  }
-
-  .reader {
-    max-width: 100%;
+  .slide-content {
+    bottom: 2.3rem;
   }
 }
