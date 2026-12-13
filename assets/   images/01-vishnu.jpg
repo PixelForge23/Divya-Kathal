@@ -1,1 +1,29 @@
-<img src="assets/images/vishnu.jpg" alt="Lord Vishnu">
+
+<!-- Slide 2: Vishnu -->
+<div class="carousel-slide" style="--fallback-bg: linear-gradient(135deg, #163a5f, #7c3a19);">
+
+  <img
+    src="assets/images/vishnu.jpg"
+    alt="Lord Vishnu – శ్రీ మహావిష్ణువు"
+    loading="lazy"
+    onerror="this.style.display='none'"
+  />
+
+  <div class="slide-overlay"></div>
+
+  <div class="slide-content">
+    <span class="deity-badge">ఓం నమో నారాయణాయ</span>
+
+    <h1>Divya Kathalu – దివ్య కథలు</h1>
+
+    <p class="deity-title">
+      శ్రీ మహావిష్ణువు · Lord Vishnu
+    </p>
+
+    <p class="deity-desc">
+      విశ్వ రక్షకుడు, ధర్మ సంస్థాపకుడు –
+      దశావతారాల పుణ్య గాథలు.
+    </p>
+  </div>
+
+</div>
