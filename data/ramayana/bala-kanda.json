@@ -1,44 +1,117 @@
 {
   "id": "bala-kanda",
-  "name": "బాల కాండ",
-  "nameEn": "Bala Kanda",
-  "introduction": "బాల కాండ రామాయణం యొక్క మొదటి భాగం. ఇందులో అయోధ్యా నగర వర్ణన, దశరథ మహారాజు పుత్రకామేష్టి యాగం, శ్రీరామాది నలుగురు కుమారుల జననం, వారి బాల్య విద్య, విశ్వామిత్రుని ఆగమనం, తాటక వధ, అహల్యా శాప విమోచనం, జనక రాజు యజ్ఞంలో సీతా స్వయంవరం మరియు రామ-సీతా కల్యాణం వర్ణించబడ్డాయి.",
-  "stories": [
+  "book": "ramayana",
+  "number": 1,
+  "title": "Bala Kanda",
+  "titleTelugu": "బాలకాండ",
+  "summary": "శ్రీరామ జననం, విశ్వామిత్రుని యాగ రక్షణ, తాటక వధ, అహల్య శాప విమోచనం, శివధనుర్భంగం మరియు శ్రీ సీతారామ కళ్యాణం.",
+  "chapters": [
     {
-      "title": "అయోధ్యా నగరం మరియు దశరథ మహారాజు",
-      "titleEn": "Ayodhya and King Dasharatha",
-      "paragraphs": [
-        "కోసల దేశంలో అయోధ్య అనే మహానగరం ఉండేది. ఆ నగరం ఇక్ష్వాకు వంశ రాజులచే పాలించబడుతూ ఉండేది. ఆ సమయంలో దశరథ మహారాజు అయోధ్యను పాలిస్తున్నాడు. అతడు ధర్మనిష్ఠుడు, ప్రజలకు ప్రియుడు, గొప్ప యోధుడు.",
-        "దశరథునికి ముగ్గురు భార్యలు – కౌసల్య, కైకేయి, సుమిత్ర. అయినా అతనికి సంతానం లేకపోవడంతో మనసు బాధపడేది. ఋషుల సలహా మేరకు అతడు పుత్రకామేష్టి యాగం చేశాడు. యాగం చివరలో అగ్నిదేవుడు పాయసం అందించాడు. ఆ పాయసాన్ని ముగ్గురు రాణులు భుజించారు.",
-        "కాలక్రమేణా కౌసల్యకు రాముడు, కైకేయికి భరతుడు, సుమిత్రకు లక్ష్మణుడు మరియు శత్రుఘ్నుడు జన్మించారు. నలుగురు కుమారులు ధర్మం, విలువిద్య, శాస్త్రాలు నేర్చుకుని పెరిగారు. రాముడు అందరికీ ప్రియుడు, గుణవంతుడు."
-      ],
-      "characters": ["దశరథుడు", "కౌసల్య", "కైకేయి", "సుమిత్ర", "రాముడు", "భరతుడు", "లక్ష్మణుడు", "శత్రుఘ్నుడు"],
-      "events": ["పుత్రకామేష్టి యాగం", "నలుగురు కుమారుల జననం"],
-      "morals": ["ధర్మనిష్ఠతో జీవించడం", "సంతానం కోసం యజ్ఞం చేయడంలో భక్తి"]
+      "number": 1,
+      "title": "రామాయణ ఆవిర్భావం మరియు అయోధ్య",
+      "verses": [
+        {
+          "number": 1,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "ఒకనాడు వాల్మీకి మహర్షి తన ఆశ్రమంలో నారద మహర్షిని కలిసి, \"ఈ భూమిపై సత్యం, ధర్మం, ధైర్యం, దయ వంటి అన్ని మంచి గుణాలు ఉన్న మహాపురుషుడు ఎవరైనా ఉన్నారా?\" అని అడిగాడు. అందుకు నారదుడు సంతోషించి, అయోధ్య రాకుమారుడైన శ్రీరాముని గొప్పతనాన్ని వివరించాడు. ఆ తర్వాత బ్రహ్మదేవుని ఆదేశం మేరకు వాల్మీకి మహర్షి శ్రీరాముని జీవిత చరిత్రను రామాయణంగా రచించాడు.",
+          "english": "One day, Sage Valmiki asked Sage Narada if there was any great man on earth endowed with truth, dharma, courage, and compassion. Narada explained the greatness of Sri Rama, the prince of Ayodhya. Later, by the order of Brahma, Valmiki composed the Ramayana."
+        },
+        {
+          "number": 2,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "సరయూ నది ఒడ్డున కోసల దేశానికి రాజధానిగా అయోధ్య అనే అందమైన నగరం ఉండేది. అక్కడ ప్రజలంతా ఎప్పుడూ సుఖసంతోషాలతో, ధర్మంగా జీవించేవారు. ఆ రాజ్యాన్ని సూర్యవంశానికి చెందిన దశరథ మహారాజు పరిపాలించేవాడు. ఆయనకు కౌసల్య, సుమిత్ర, కైకేయి అనే ముగ్గురు భార్యలు ఉన్నారు. రాజ్యంలో అన్ని సంపదలు ఉన్నా, తనకు పిల్లలు లేరనే బాధ దశరథుని ఎప్పుడూ వేధించేది.",
+          "english": "On the banks of the Sarayu river, there was a beautiful city called Ayodhya, the capital of Kosala. The people lived happily and righteously. King Dasharatha of the Solar dynasty ruled it. He had three wives: Kausalya, Sumitra, and Kaikeyi. Despite all his wealth, the sorrow of having no children always troubled him."
+        }
+      ]
     },
     {
-      "title": "విశ్వామిత్రుని యాగ రక్షణ",
-      "titleEn": "Protection of Vishwamitra's Sacrifice",
-      "paragraphs": [
-        "ఒకనాడు విశ్వామిత్ర మహర్షి అయోధ్యకు వచ్చి దశరథుని కలిశాడు. తన యాగాన్ని రాక్షసులు భంగపరుస్తున్నారని, రామలక్ష్మణులను తనతో పంపమని కోరాడు. దశరథుడు మొదట సంకోచించినా, వసిష్ఠుని సలహా మేరకు రామలక్ష్మణులను పంపాడు.",
-        "మార్గంలో తాటక అనే రాక్షసిని రాముడు సంహరించాడు. ఆ తర్వాత యాగశాలకు చేరుకుని మారీచ, సుబాహు మొదలైన రాక్షసులను అడ్డుకున్నాడు. యాగం విజయవంతంగా పూర్తయింది.",
-        "విశ్వామిత్రుడు రామునికి దివ్యాస్త్రాలు బోధించాడు. తరువాత వారు మిథిలకు వెళ్లారు. మార్గంలో అహల్యను శాపం నుండి విముక్తి చేశాడు రాముడు."
-      ],
-      "characters": ["విశ్వామిత్రుడు", "రాముడు", "లక్ష్మణుడు", "తాటక", "మారీచుడు", "అహల్య"],
-      "events": ["తాటక వధ", "యాగ రక్షణ", "అహల్యా శాప విమోచనం"],
-      "morals": ["గురువాక్యం పాటించడం", "ధర్మ రక్షణకు సిద్ధపడటం"]
+      "number": 2,
+      "title": "శ్రీరామ జననం మరియు బాల్యం",
+      "verses": [
+        {
+          "number": 1,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "సంతానం కోసం దశరథ మహారాజు కులగురువు వశిష్ఠుని సలహాతో, ఋష్యశృంగ మహర్షి ఆధ్వర్యంలో పుత్రకామేష్టి యాగం నిర్వహించాడు. అదే సమయంలో రావణాసురుని అరాచకాలను ఆపడానికి దేవతలంతా మహావిష్ణువును వేడుకోగా, తాను దశరథునికి పుత్రుడిగా జన్మిస్తానని విష్ణువు మాట ఇచ్చాడు. యాగగుండం నుండి ఒక దివ్య పురుషుడు బంగారు పాత్రలో దివ్య పాయసం తెచ్చి దశరథునికి ఇచ్చాడు. దశరథుడు దానిని తన ముగ్గురు భార్యలకు పంచాడు. చైత్ర శుద్ధ నవమి రోజున కౌసల్యకు శ్రీరాముడు, కైకేయికి భరతుడు, సుమిత్రకు లక్ష్మణుడు మరియు శత్రుఘ్నుడు జన్మించారు. నలుగురు రాకుమారుల జననంతో అయోధ్యా నగరం పండుగ వాతావరణంతో నిండిపోయింది.",
+          "english": "For progeny, King Dasharatha performed the Putrakameshti Yaga under Sage Rishyashringa. Meanwhile, the gods prayed to Vishnu to stop Ravana, and Vishnu promised to be born as Dasharatha's son. A divine being gave sacred payasam to Dasharatha, which he distributed to his three wives. On Chaitra Shuddha Navami, Rama was born to Kausalya, Bharata to Kaikeyi, and Lakshmana and Shatrughna to Sumitra. Ayodhya celebrated the birth of the four princes."
+        },
+        {
+          "number": 2,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "రాముడు, భరతుడు, లక్ష్మణుడు, శత్రుఘ్నుడు చిన్నప్పటి నుండే ఎంతో ప్రేమగా, కలిసిమెలిసి పెరిగారు. లక్ష్మణుడు ఎప్పుడూ రాముని నీడలా వెంటే ఉండేవాడు; శత్రుఘ్నుడు భరతుడికి తోడుగా ఉండేవాడు. గురువు వశిష్ఠ మహర్షి వద్ద నలుగురు వేదాలు, శాస్త్రాలు, విలువిద్య (ధనుర్విద్య), మరియు మంచి నడవడికను నేర్చుకున్నారు.",
+          "english": "Rama, Bharata, Lakshmana, and Shatrughna grew up with great love and unity. Lakshmana was always like Rama's shadow, and Shatrughna accompanied Bharata. Under Sage Vashishtha, they learned the Vedas, sciences, archery, and good conduct."
+        }
+      ]
     },
     {
-      "title": "సీతా స్వయంవరం మరియు కల్యాణం",
-      "titleEn": "Sita's Swayamvara and Marriage",
-      "paragraphs": [
-        "మిథిలా నగరంలో జనక మహారాజు ఒక గొప్ప యజ్ఞం నిర్వహిస్తున్నాడు. అతని కుమార్తె సీతను వివాహం చేసుకోవాలంటే శివధనుస్సును ఎక్కుపెట్టాలి అని షరతు వేశాడు. అనేక మంది రాజులు ప్రయత్నించి విఫలమయ్యారు.",
-        "విశ్వామిత్రుని ఆదేశంతో రాముడు ఆ ధనుస్సును సులభంగా ఎత్తి ఎక్కుపెట్టాడు. ధనుస్సు విరిగిపోయింది. జనకుడు సంతోషంతో సీతను రామునికి ఇచ్చాడు. లక్ష్మణుడు ఊర్మిళను, భరతుడు మాండవిని, శత్రుఘ్నుడు శ్రుతకీర్తిని వివాహం చేసుకున్నారు.",
-        "వివాహం తర్వాత పరశురాముడు వచ్చి రాముని పరీక్షించాడు. రాముడు పరశురాముని ధనుస్సును ఎక్కుపెట్టి అతని అహంకారాన్ని అణచాడు. తరువాత అందరూ అయోధ్యకు తిరిగి వచ్చారు."
-      ],
-      "characters": ["జనకుడు", "సీత", "రాముడు", "లక్ష్మణుడు", "పరశురాముడు", "ఊర్మిళ"],
-      "events": ["శివధనుర్భంగం", "సీతా కల్యాణం", "పరశురామ సమాగమం"],
-      "morals": ["శక్తి కంటే ధర్మం గొప్పది", "వినయంతో గెలుచుకునే గౌరవం"]
+      "number": 3,
+      "title": "విశ్వామిత్రుని రాక మరియు తాటక వధ",
+      "verses": [
+        {
+          "number": 1,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "రామునికి 16 ఏళ్ల వయసున్నప్పుడు బ్రహ్మర్షి విశ్వామిత్రుడు అయోధ్యకు వచ్చాడు. తాను అడవిలో చేసే యాగాన్ని రాక్షసులు చెడగొడుతున్నారని, వారిని ఆపడానికి రాముడిని తనతో పంపమని దశరథుని అడిగాడు. తండ్రి ఆజ్ఞ మేరకు రామలక్ష్మణులు విశ్వామిత్రుని వెంట అడవికి బయలుదేరారు. దారిలో విశ్వామిత్రుడు వారికి ఆకలి, దప్పిక, అలసట తెలియకుండా ఉండే బల, అతిబల అనే శక్తివంతమైన మంత్రాలను నేర్పించాడు. తాటక వనానికి చేరుకోగానే, భయంకర రాక్షసి తాటక వారిపై దాడి చేసింది. లోకకళ్యాణం కోసం దుష్టులను శిక్షించడం ధర్మమని గురువు చెప్పడంతో, రాముడు ధైర్యంగా ఒక్క బాణంతో తాటకను అంతం చేశాడు.",
+          "english": "When Rama was 16, Sage Vishwamitra came to Ayodhya. He asked Dasharatha to send Rama to protect his Yaga from demons. Following his father's command, Rama and Lakshmana went with Vishwamitra. Vishwamitra taught them the powerful Bala and Atibala mantras to ward off hunger and fatigue. When they reached the Tataka forest, the demoness Tataka attacked them. As instructed by the sage, Rama bravely killed Tataka with a single arrow."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "యాగ రక్షణ మరియు అహల్య శాప విమోచనం",
+      "verses": [
+        {
+          "number": 1,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "రాముని ధైర్యానికి మెచ్చిన విశ్వామిత్రుడు ఆయనకు అనేక దివ్యాస్త్రాలను ప్రసాదించాడు. అనంతరం వారు సిద్ధాశ్రమం చేరుకుని ఆరు రోజుల పాటు యాగం ప్రారంభించారు. రామలక్ష్మణులు నిద్రాహారాలు మాని కాపలా కాశారు. చివరి రోజు మారీచుడు, సుబాహుడు అనే రాక్షసులు యాగాన్ని చెడగొట్టడానికి రాగా, రాముడు మారీచుని మానవాస్త్రంతో దూరంగా సముద్రంలోకి విసిరేశాడు, సుబాహుని ఆగ్నేయాస్త్రంతో సంహరించాడు. యాగం విజయవంతంగా పూర్తయింది.",
+          "english": "Impressed by Rama's courage, Vishwamitra gave him many divine weapons. They reached Siddhashrama and started a six-day Yaga. Rama and Lakshmana guarded it without sleep or food. On the last day, demons Maricha and Subahu came to disrupt it. Rama threw Maricha far into the ocean with the Manava Astra and killed Subahu with the Agneya Astra. The Yaga was completed successfully."
+        },
+        {
+          "number": 2,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "యాగం ముగిసిన తర్వాత విశ్వామిత్రుడు రామలక్ష్మణులను మిథిలా నగరానికి తీసుకెళ్లాడు. దారిలో గౌతమ మహర్షి ఆశ్రమం కనిపించింది. పూర్వం శాపం కారణంగా ఎవరికీ కనిపించకుండా బూడిదలో పడి ఉన్న అహల్య, శ్రీరాముని పాదధూళి సోకగానే శాపవిముక్తురాలై మళ్లీ దివ్య రూపాన్ని పొందింది. రామలక్ష్మణులు ఆమెకు నమస్కరించి ఆశీర్వాదం తీసుకున్నారు.",
+          "english": "After the Yaga, Vishwamitra took Rama and Lakshmana to Mithila. On the way, they saw Sage Gautama's hermitage. Ahalya, who was cursed and invisible in ashes, was freed from the curse by the dust of Rama's feet and regained her divine form. Rama and Lakshmana bowed to her and received her blessings."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "శివధనుర్భంగం మరియు శ్రీ సీతారామ కళ్యాణం",
+      "verses": [
+        {
+          "number": 1,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "మిథిలా నగరంలో జనక మహారాజు వీరికి ఘన స్వాగతం పలికాడు. జనకుడు తన కుమార్తె సీతాదేవి వివాహం కోసం ఒక పరీక్ష పెట్టాడు—తన వద్ద ఉన్న అతి బరువైన శివధనుస్సును ఎక్కుపెట్టిన వారికే సీతను ఇచ్చి పెళ్లి చేస్తానని ప్రకటించాడు. ఎందరో బలమైన రాజులు ప్రయత్నించి ఆ విల్లును కదపలేకపోయారు. విశ్వామిత్రుని అనుమతితో రాముడు ఆ విల్లు వద్దకు వెళ్లి, అందరూ చూస్తుండగానే దానిని అవలీలగా ఎత్తి నారిని లాగాడు. ఆ బలానికి శివధనుస్సు పెద్ద శబ్దంతో రెండు ముక్కలుగా విరిగిపోయింది. సభ అంతా జయజయధ్వానాలతో మారుమోగింది.",
+          "english": "In Mithila, King Janaka welcomed them. Janaka had set a test for Sita's marriage—whoever could string the heavy Shiva Dhanush would marry her. Many mighty kings tried and failed. With Vishwamitra's permission, Rama approached the bow, lifted it effortlessly, and pulled the string. The bow broke into two with a loud noise. The entire assembly echoed with chants of victory."
+        },
+        {
+          "number": 2,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "జనక మహారాజు అయోధ్య నుండి దశరథ మహారాజును, వశిష్ఠుని ఆహ్వానించాడు. శుభ ముహూర్తంలో వేదమంత్రాల నడుమ అంగరంగ వైభవంగా శ్రీరామునికి సీతాదేవితో వివాహం జరిగింది. అదే మండపంలో లక్ష్మణునికి ఊర్మిళతో, భరతునికి మాండవితో, శత్రుఘ్నునికి శ్రుతకీర్తితో వివాహాలు జరిగాయి.",
+          "english": "King Janaka invited King Dasharatha and Vashishtha from Ayodhya. At an auspicious time, amidst Vedic chants, Sri Rama married Sita. In the same mandap, Lakshmana married Urmila, Bharata married Mandavi, and Shatrughna married Shrutakirti."
+        },
+        {
+          "number": 3,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "వివాహాల తర్వాత అందరూ సంతోషంగా అయోధ్యకు తిరిగి వెళ్తుండగా, దారిలో పరశురాముడు ఎదురయ్యాడు. శివుని విల్లు విరిచిన రాముని బలాన్ని పరీక్షించడానికి, తన వద్ద ఉన్న వైష్ణవ ధనుస్సును ఎక్కుపెట్టమని సవాలు చేశాడు. రాముడు ఎంతో వినయంగా ఆ విల్లును తీసుకుని క్షణంలో ఎక్కుపెట్టాడు. దాంతో రాముడు సాక్షాత్తు మహావిష్ణువు అవతారమని గ్రహించిన పరశురాముడు, ఆయనను ఆశీర్వదించి వెళ్లిపోయాడు. అనంతరం నవదంపతులందరూ అయోధ్యకు చేరుకున్నారు.",
+          "english": "After the weddings, while returning to Ayodhya, Parashurama confronted them. To test Rama's strength, he challenged him to string his Vaishnava bow. Rama humbly took the bow and strung it in an instant. Realizing that Rama was an incarnation of Vishnu, Parashurama blessed him and left. The newlyweds then reached Ayodhya."
+        },
+        {
+          "number": 4,
+          "sanskrit": "",
+          "transliteration": "",
+          "telugu": "బాలకాండ నుండి మనం నేర్చుకోవాల్సిన నీతులు: 1. తల్లిదండ్రులు & గురువుల పట్ల గౌరవం: పెద్దల మాటను గౌరవించి నడుచుకోవడం వల్ల జీవితంలో గొప్ప విజయాలు లభిస్తాయి. 2. ధైర్యం మరియు బాధ్యత: కష్టాలు ఎదురైనప్పుడు భయపడకుండా ధైర్యంగా నిలబడాలి. 3. వినయం: ఎంత పెద్ద బలం, విజయం ఉన్నా ఎప్పుడూ వినయంగా ఉండటమే నిజమైన గొప్పతనం.",
+          "english": "Moral of Bala Kanda: 1. Respect parents and teachers: Following the words of elders leads to great success in life. 2. Courage and responsibility: Stand bravely without fear when facing difficulties. 3. Humility: True greatness lies in remaining humble despite great strength and victory."
+        }
+      ]
     }
   ]
 }
