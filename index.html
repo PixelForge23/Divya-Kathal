@@ -37,31 +37,107 @@
   <main>
     <!-- HOME -->
     <section id="homeView" class="view active">
-      <div class="hero">
-        <h1>Divya Kathalu</h1>
-        <p class="subtitle">దివ్య కథలు</p>
+
+      <!-- AUTO-SCROLLING DEITY HERO CAROUSEL -->
+      <div class="hero-carousel" id="heroCarousel" aria-label="Sacred Deities Showcase">
+        <div class="carousel-track">
+          <!-- Slide 1: Shiva -->
+          <div class="carousel-slide active" style="--fallback-bg: linear-gradient(135deg, #1b2845, #4b2c20);">
+            <img src="images/shiva.jpg" alt="Lord Shiva – పరమశివుడు" loading="eager" />
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="deity-badge">ఓం నమః శివాయ</span>
+              <h1>Divya Kathalu – దివ్య కథలు</h1>
+              <p class="deity-title">శ్రీ పరమశివుడు · Lord Shiva</p>
+              <p class="deity-desc">సృష్టి, స్థితి, లయ కారకుడు – ఆదియోగి మహాదేవుని దివ్య మహిమలు.</p>
+            </div>
+          </div>
+
+          <!-- Slide 2: Vishnu -->
+          <div class="carousel-slide" style="--fallback-bg: linear-gradient(135deg, #163a5f, #7c3a19);">
+            <img src="images/vishnu.jpg" alt="Lord Vishnu – శ్రీ మహావిష్ణువు" loading="lazy" />
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="deity-badge">ఓం నమో నారాయణాయ</span>
+              <h1>Divya Kathalu – దివ్య కథలు</h1>
+              <p class="deity-title">శ్రీ మహావిష్ణువు · Lord Vishnu</p>
+              <p class="deity-desc">విశ్వ రక్షకుడు, ధర్మ సంస్థాపకుడు – దశావతారాల పుణ్య గాథలు.</p>
+            </div>
+          </div>
+
+          <!-- Slide 3: Brahma -->
+          <div class="carousel-slide" style="--fallback-bg: linear-gradient(135deg, #5c2c16, #b85d19);">
+            <img src="images/brahma.jpg" alt="Lord Brahma – బ్రహ్మదేవుడు" loading="lazy" />
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="deity-badge">ఓం బ్రహ్మణే నమః</span>
+              <h1>Divya Kathalu – దివ్య కథలు</h1>
+              <p class="deity-title">శ్రీ బ్రహ్మదేవుడు · Lord Brahma</p>
+              <p class="deity-desc">సృష్టికర్త, వేద స్వరూపుడు – సనాతన జ్ఞానం మరియు పురాణాల మూలం.</p>
+            </div>
+          </div>
+
+          <!-- Slide 4: Rama -->
+          <div class="carousel-slide" style="--fallback-bg: linear-gradient(135deg, #6b2d14, #c45c26);">
+            <img src="images/rama.jpg" alt="Lord Rama – శ్రీరాముడు" loading="lazy" />
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="deity-badge">జై శ్రీరామ్</span>
+              <h1>Divya Kathalu – దివ్య కథలు</h1>
+              <p class="deity-title">శ్రీరామచంద్రుడు · Lord Rama</p>
+              <p class="deity-desc">మర్యాద పురుషోత్తముడు – సత్యం, ధర్మం, భక్తికి ప్రతీకైన రామాయణం.</p>
+            </div>
+          </div>
+
+          <!-- Slide 5: Krishna -->
+          <div class="carousel-slide" style="--fallback-bg: linear-gradient(135deg, #1d3557, #8b3a12);">
+            <img src="images/krishna.jpg" alt="Lord Krishna – శ్రీకృష్ణుడు" loading="lazy" />
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+              <span class="deity-badge">జై శ్రీకృష్ణ</span>
+              <h1>Divya Kathalu – దివ్య కథలు</h1>
+              <p class="deity-title">శ్రీకృష్ణ పరమాత్మ · Lord Krishna</p>
+              <p class="deity-desc">గీతాచార్యుడు – కర్మ, భక్తి, జ్ఞాన యోగాలను బోధించిన జగద్గురువు.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous slide">&#10094;</button>
+        <button class="carousel-btn next" id="carouselNext" aria-label="Next slide">&#10095;</button>
+
+        <!-- Dots -->
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Slide selector"></div>
+
+        <!-- Auto-scroll progress bar -->
+        <div class="carousel-progress"><span id="carouselProgressBar"></span></div>
+      </div>
+
+      <!-- INTRO TEXT -->
+      <div class="hero-intro animate-fade-up">
         <p>
-          హిందూ ఇతిహాసాలైన రామాయణం, మహాభారతం మరియు భగవద్గీతను సరళమైన తెలుగులో చదవండి.
+          హిందూ ఇతిహాసాలైన <strong>రామాయణం</strong>, <strong>మహాభారతం</strong> మరియు <strong>భగవద్గీత</strong>ను సరళమైన తెలుగులో చదవండి.
           ధర్మం, భక్తి, కర్తవ్యం – ఈ దివ్య కథలు జీవితానికి మార్గదర్శకాలు.
         </p>
       </div>
 
+      <!-- EPICS GRID -->
       <div class="epics-grid">
-        <article class="epic-card" data-epic="ramayana" tabindex="0">
+        <article class="epic-card animate-card" style="--delay: 0.1s" data-epic="ramayana" tabindex="0">
           <div class="icon">🏹</div>
           <h2>Ramayana</h2>
           <div class="telugu">రామాయణం</div>
           <p>వాల్మీకి ఆదికావ్యం. శ్రీరాముని జీవితం, సీతా సహనం, హనుమంతుని భక్తి – ఏడు కాండలు.</p>
         </article>
 
-        <article class="epic-card" data-epic="mahabharata" tabindex="0">
+        <article class="epic-card animate-card" style="--delay: 0.22s" data-epic="mahabharata" tabindex="0">
           <div class="icon">⚔️</div>
           <h2>Mahabharata</h2>
           <div class="telugu">మహాభారతం</div>
           <p>వ్యాస మహాకావ్యం. కురుక్షేత్ర యుద్ధం, ధర్మ సంక్షోభం, 18 పర్వాల గొప్ప కథ.</p>
         </article>
 
-        <article class="epic-card" data-epic="bhagavad-gita" tabindex="0">
+        <article class="epic-card animate-card" style="--delay: 0.34s" data-epic="bhagavad-gita" tabindex="0">
           <div class="icon">🕉️</div>
           <h2>Bhagavad Gita</h2>
           <div class="telugu">భగవద్గీత</div>
@@ -85,10 +161,11 @@
     <p><strong>Divya Kathalu – దివ్య కథలు</strong></p>
     <p>రామాయణం · మహాభారతం · భగవద్గీత</p>
     <p style="margin-top:0.6rem;font-size:0.85rem">
-      Pure HTML, CSS &amp; JavaScript · Content in JSON · No images · Built for reading
+      Pure HTML, CSS &amp; JavaScript · Content in JSON · Built for Devotional Reading
     </p>
   </footer>
 
+  <script src="js/carousel.js"></script>
   <script src="js/content.js"></script>
   <script src="js/search.js"></script>
   <script src="js/app.js"></script>
